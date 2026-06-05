@@ -1,0 +1,27 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f585331b13cb474499c8ad36d3714949, type: 3}
+  m_Name: patty
+  m_EditorClassIdentifier: Assembly-CSharp::FoodComponentData
+  componentType: 2
+  canBeInBurger: 1
+  canBeCooked: 1
+  cookStages:
+  - stageId: 0
+    requiredProgress: 0
+    material: {fileID: 2100000, guid: 208bcb416e45b7f4a966398ab2f76a57, type: 2}
+  - stageId: 1
+    requiredProgress: 30
+    material: {fileID: 2100000, guid: 1b2650e2feade3e4a90c2e5e5c56221b, type: 2}
+  - stageId: 2
+    requiredProgress: 60
+    material: {fileID: 2100000, guid: 2359e22cdd8616949b57f460bddf7ce0, type: 2}
